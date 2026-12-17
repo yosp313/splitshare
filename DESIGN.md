@@ -2,142 +2,98 @@
 name: SplitShare
 description: A warm, plainspoken tool for splitting a shared meal fairly.
 colors:
-  ink: '#111111'
-  muted: '#746f65'
-  ground: '#f5f2ea'
-  paper: '#fbfaf6'
-  line: '#ded9cd'
-  yellow: '#f4c63d'
-  coral: '#e27a55'
-  blue: '#6d7fce'
-  settled: '#dce9c9'
-  dark-panel: '#2b2b29'
-  dark-hover: '#2c2c2a'
-  dark-copied: '#3b392f'
-  dark-border: '#44423e'
-  warm-brown: '#4d4328'
-  settled-ink: '#52663f'
-  lede-ink: '#605c53'
-  eyebrow-ink: '#6b675e'
-  claim-ink: '#7c6826'
-  money-ink: '#7e796e'
-  live-green: '#83ae67'
-  secondary-ink: '#898479'
-  tab-ink: '#8b867b'
-  owe-kicker: '#8c7c48'
-  owe-muted: '#8d8160'
-  owe-value: '#9d906f'
-  quiet-ink: '#8d887d'
-  placeholder: '#9a9589'
-  error-ink: '#a14e33'
-  owe-icon: '#a48728'
-  faint-ink: '#aaa499'
-  invite-kicker: '#99978f'
-  footer-ink: '#aaa59a'
-  share-ink: '#aaa69d'
-  invite-copy: '#c1beb5'
-  ring-muted: '#c6bbae'
-  input-hover: '#c7c0b2'
-  dash-border: '#c8c2b5'
-  ring-border: '#d8d2c5'
-  input-border: '#e5dfd2'
-  field-border: '#e5e0d5'
-  loader-border: '#e8e2d6'
-  people-border: '#e8e3d8'
-  owe-rule: '#ead79e'
-  people-rule: '#ebe7dc'
-  item-rule: '#ebe7df'
-  owe-border: '#ebd79a'
-  total-border: '#f0cabb'
-  error-surface: '#f8e4de'
-  total-surface: '#f9e7df'
-  yellow-hover: '#ffd65b'
-  paper-wash: '#fff7dc'
-  white: '#fff'
-  white-soft: 'rgba(255,255,255,.08)'
-  shadow-soft: 'rgba(53, 48, 39, .08)'
+  light:
+    ground: '#f5f2ea'
+    paper: '#fbfaf6'
+    raised: '#ffffff'
+    sunk: '#eeeade'
+    ink: '#16140f'
+    ink-2: '#4f4b41'
+    muted: '#6d685d'
+    line: '#e3ddd0'
+    line-strong: '#cbc4b3'
+    yellow: '#f4c63d'
+    yellow-soft: '#fff4cc'
+    yellow-line: '#ecd68a'
+    yellow-ink: '#4d4328'
+    coral: '#c9532c'
+    blue: '#6d7fce'
+    success: '#2e7d4f'
+    pending: '#86610f'
+    error: '#b3261e'
+  dark:
+    ground: '#12122a'
+    paper: '#1a1a2e'
+    raised: '#25263a'
+    sunk: '#0f0f24'
+    ink: '#e8e6e1'
+    ink-2: '#cfcdc6'
+    muted: '#aaa8a0'
+    line: '#3a3c53'
+    line-strong: '#4d4f6b'
+    yellow: '#f4c63d'
+    yellow-soft: '#2f2a1c'
+    yellow-line: '#6b5c2a'
+    yellow-ink: '#f2dc94'
+    coral: '#ee8a68'
+    blue: '#8c9be0'
+    success: '#7cc48a'
+    pending: '#e0b954'
+    error: '#f0877d'
 typography:
   display:
     fontFamily: 'Manrope, sans-serif'
-    fontSize: 'clamp(3.6rem, 8.2vw, 6.9rem)'
+    fontSize: 'clamp(48px, 7.4vw, 88px)'
     fontWeight: 800
-    lineHeight: 0.91
-    letterSpacing: '-0.09em'
-  body:
+    lineHeight: 0.96
+    letterSpacing: '-0.045em'
+  heading:
     fontFamily: 'Manrope, sans-serif'
-    fontSize: '16px'
+    fontSize: 'clamp(30px, 3.6vw, 44px)'
+    fontWeight: 800
+    lineHeight: 1.05
+    letterSpacing: '-0.035em'
+  title:
+    fontSize: '20px–26px'
+    fontWeight: 800
+    letterSpacing: '-0.02em to -0.03em'
+  body:
+    fontSize: '15px'
     fontWeight: 400
-    lineHeight: 1.65
+    lineHeight: 1.5
+  small:
+    fontSize: '13px–14px'
   label:
     fontFamily: 'DM Mono, monospace'
-    fontSize: '10px'
-    fontWeight: 400
-    lineHeight: 1.4
+    fontSize: '11px'
     letterSpacing: '0.08em'
-  serifAccent:
-    fontFamily: 'Playfair Display, serif'
-    fontSize: '25px'
-    fontWeight: 600
-    lineHeight: 1.05
-    letterSpacing: '-0.06em'
-  scale:
-    xxs: '8px'
-    xs: '9px'
-    sm: '11px'
-    body: '12px'
-    body-lg: '13px'
-    md: '17px'
-    code: '14px'
-    action: '15px'
-    title-sm: '19px'
-    title: '21px'
-    title-lg: '23px'
-    display-sm: '24px'
-    display-md: '30px'
-    display-lg: '31px'
-    display-xl: '32px'
-    display-2xl: '34px'
-    mobile: '54px'
-    mobile-lg: '61px'
-    room-max: '62px'
-    heading-max: '50px'
-    hero: '98px'
-    hero-max: '111px'
+    textTransform: uppercase
 rounded:
-  xs: '2px'
-  sm: '5px'
-  md: '8px'
-  lg: '14px'
-  field: '7px'
-  pill-sm: '4px'
-  error: '6px'
-  control: '9px'
-  panel-sm: '10px'
-  panel-lg: '12px'
-  panel-xl: '13px'
-  button-lg: '15px'
+  control: '8px–12px'
+  panel: '12px'
+  card: '18px'
+  modal: '20px'
+  pill: '999px (status badges, room chip, date chip only)'
+  circle: 'avatars and icon buttons'
 spacing:
-  sm: '8px'
-  md: '16px'
-  lg: '26px'
+  scale: '4 · 8 · 12 · 16 · 20 · 24 · 32 · 40'
+  gutter: '24px desktop, 16px mobile'
+  page-max: '1180px'
 components:
   button-primary:
     backgroundColor: '{colors.ink}'
-    textColor: '#ffffff'
-    rounded: '{rounded.md}'
-    padding: '0 18px'
-    height: '43px'
+    textColor: 'on-ink (#fff light, #12122a dark)'
+    rounded: '10px'
+    height: '44px (48px coarse pointer)'
   button-accent:
     backgroundColor: '{colors.yellow}'
-    textColor: '{colors.ink}'
-    rounded: '{rounded.md}'
-    padding: '0 18px'
-    height: '43px'
-  surface-card:
+    textColor: '#16140f'
+    rounded: '10px'
+    height: '44px (48px coarse pointer)'
+  card:
     backgroundColor: '{colors.paper}'
-    textColor: '{colors.ink}'
-    rounded: '{rounded.lg}'
-    padding: '30px'
+    rounded: '18px'
+    padding: '20px–28px'
 ---
 
 # Design System: SplitShare
@@ -146,105 +102,84 @@ components:
 
 **Creative North Star: "A good table, made legible."**
 
-SplitShare uses a warm paper ground, black ink, and small signals of yellow and coral to make a practical money tool feel human at the table. The visual voice is direct and lightly editorial: oversized compact headlines set the mood, while monospaced labels and ruled surfaces make the calculation auditable.
-
-The system is intentionally friendly without becoming playful chrome. Its best moments are small acts of clarity: a room code that is easy to copy, an item that visibly belongs to someone, and a fair total that stands apart from the working details.
+A warm paper ground, black ink, and small signals of yellow and coral make a practical money tool feel human. The voice is direct and lightly editorial: confident headlines, quiet supporting copy, and ruled surfaces that keep the arithmetic auditable.
 
 **Key Characteristics:**
-- Warm off-white ground with paper-toned surfaces.
-- Black ink and mono labels for trust and scanability.
-- Yellow for action and attention; coral for emphasis and warmth.
-- Compact rounded corners, fine borders, and restrained ambient shadows.
+- Warm off-white ground (light) or deep navy ground (dark). Never pure black or pure white backgrounds.
+- Ink for text and the primary action; yellow for selection, claims, and the one thing to do next; coral for warmth and emphasis.
+- One token set per theme in `src/styles.css`. Components reference tokens only, so dark mode needs no per-component overrides.
+- Body text is 15px, supporting text 13–14px, mono labels 11px. Nothing smaller.
 
 ## Colors
 
-The palette is warm and low-glare, with yellow and coral used sparingly as functional signals rather than decoration.
+Defined as CSS custom properties on `:root` (light) and `[data-theme="dark"]`. Do not hardcode hex values in components; the only literals are `#16140f` on yellow surfaces (yellow stays yellow in both themes) and the translucent shadows.
 
-### Primary
-- **Ink**: the main text and primary action color.
-- **Sunlit Yellow**: action, selection, and the most important live signal.
-- **Table Coral**: editorial emphasis, errors, and secondary attention.
-
-### Secondary
-- **Quiet Blue**: available for secondary state or future supporting information; do not let it compete with yellow.
-- **Settled Green**: paid and completed states.
-
-### Neutral
-- **Warm Ground**: page background.
-- **Paper**: cards and readable working surfaces.
-- **Muted Ink**: secondary copy and labels.
-- **Rule**: borders and dividers.
+### Roles
+- **ground / paper / raised / sunk**: page, cards, inputs and active segments, wells and inset areas.
+- **ink / ink-2 / muted**: primary, secondary, and tertiary text. `muted` still clears 4.5:1 on `ground`.
+- **line / line-strong**: decorative rules versus control borders.
+- **yellow family**: actions, claimed items, the "Your total" card, copy-success states.
+- **coral**: hero emphasis, "Add another item", the empty-state headline.
+- **success / pending / error** with matching soft surfaces: settlement badges, alerts, sync status.
+- **invite-\***: the room-invite card is intentionally high-contrast in both themes (near-black in light, raised navy in dark).
 
 ### Named Rules
-**The Fair Total Rule.** The amount a person owes must be more visually obvious than the arithmetic supporting it.
+**The Fair Total Rule.** The amount a person owes is the largest number on the room screen. It leads the sidebar on desktop and is pinned in a bottom bar on mobile.
 
 ## Typography
 
-**Display Font:** Manrope (with sans-serif fallback)
-**Body Font:** Manrope (with sans-serif fallback)
-**Label/Mono Font:** DM Mono
+**Display / Body:** Manrope (Noto Sans Arabic in the fallback stack; `<html dir="auto">`). **Labels, codes, quantities:** DM Mono. Fonts load via `<link>` in `index.html`.
 
-**Character:** Manrope is compact, friendly, and highly legible at the table. DM Mono gives codes, labels, dates, and small state indicators an instrument-like precision.
-
-### Hierarchy
-- **Display** (800, `clamp(58px, 8.2vw, 111px)`, `.91`): welcome headline and high-level product promise.
-- **Headline** (800, `clamp(30px, 3.4vw, 50px)`, `.95`): room and receipt titles.
-- **Title** (800, `21px–25px`, `1.05`): panel and entry-card headings.
-- **Body** (400–600, `11px–16px`, `1.5–1.65`): instructions, descriptions, and helper copy.
-- **Label** (400–800, `10px–11px`, tracked uppercase): metadata, state, and navigation cues.
+Tracking tightens with size (`-0.045em` at display, `-0.02em` at titles, none on body). Numbers that change or align use `font-variant-numeric: tabular-nums`. Form inputs are 16px so iOS never zooms.
 
 ## Layout
 
-The welcome surface uses a centered asymmetric two-column composition: an oversized message beside one focused entry card. The room surface uses a wide receipt column beside a compact details sidebar, collapsing to a single stack below `820px`. Page gutters are fluid on desktop and fixed to touch-safe margins on mobile. Vertical rhythm is generous around major headings and tighter inside working panels.
+- **Welcome:** two columns (message left, one entry card right, 440px) collapsing to one column below 860px.
+- **Room:** receipt column plus a 340px sidebar (300px below 1000px), one column below 860px. Sidebar order: your total, invite, people, friends.
+- **Top bar:** sticky, blurred ground. Brand, a centered room-code chip that copies the invite, then Install, Leave, theme toggle, avatar. Labels collapse to icons below 640px.
+- **Mobile:** 16px gutters, a fixed "Your total · Details" bar with safe-area padding, modals become bottom sheets.
+- **Item rows:** `qty | name + who claimed | price + remove | claim`. Below 1000px the claim button drops to a second row; below 640px price joins it.
 
 ## Elevation & Depth
 
-Depth is mostly tonal: warm paper against warm ground, fine rules, and a few controlled shadows. Shadows are ambient and soft, never structural or dramatic. The yellow primary action can use a small grounded offset to feel touchable.
-
-### Shadow Vocabulary
-- **Entry lift** (`0 20px 45px rgba(53, 48, 39, .10)`): welcome entry card only.
-- **Button grounding** (`0 4px 0 rgba(17, 17, 17, .10)`): primary dark buttons.
+Mostly tonal (ground → paper → raised) with fine rules. Three shadows: `sm` for active segments, `md` for the welcome card and primary-button hover, `lg` for modals. The empty-state receipt tile keeps a hard offset shadow as the product's one signature flourish.
 
 ## Shapes
 
-Surfaces use compact rounded corners: 5px for controls and dense fields, 8px for buttons and small controls, and 10–14px for larger cards. Borders are thin and warm. Avoid pills except for small status labels; circular silhouettes are reserved for avatars, icon buttons, and compact marks.
+8–12px for controls, 12px for panels, 18px for cards, 20px for modals. Pills are reserved for small status labels (badges, room chip, date chip). Circles are avatars and icon buttons only.
 
 ## Components
 
 ### Buttons
-- **Shape:** compact rounded rectangles (8px), with a 43px minimum height and 48px on coarse pointers.
-- **Primary:** black background, white text, bold Manrope, and a small grounding shadow.
-- **Accent:** yellow background with black text for the main upload or settlement action.
-- **Hover / Focus:** slight upward movement on hover; visible yellow focus ring everywhere.
+`btn-primary` (ink), `btn-accent` (yellow), `btn-ghost` (outlined), `btn-text` (quiet). Sizes `sm` (36px), default (44px), `lg` (52px); all grow on coarse pointers. Hover lift only under `(hover: hover)`. Disabled drops to 50% opacity. Submit buttons show a pending label while a request is in flight.
 
-### Cards / Containers
-- **Corner Style:** 8–14px depending on scale.
-- **Background:** paper surfaces on warm ground; dark invite card for high-contrast room sharing.
-- **Shadow Strategy:** ambient lift only on the welcome entry card.
-- **Border:** 1px warm rule for working surfaces.
-- **Internal Padding:** 17px–30px.
+### Inputs
+White (`raised`) fill, 1px `line-strong` border, 10px radius, labels above at 13px/700. Focus is an ink border plus a 4px translucent yellow halo. Inline item fields are borderless until hover or focus. Money inputs carry an `EGP` prefix.
 
-### Inputs / Fields
-- **Style:** warm near-paper background, 1px warm border, 7px radius, and clear labels above.
-- **Focus:** black border plus a 4px translucent yellow ring.
-- **Error:** pale coral background with darker coral text.
+### Focus
+Every interactive element gets a 2px ink outline with 2px offset (`:focus-visible`). Yellow alone is never the only focus signal.
 
-### Navigation
-- **Style:** quiet header with brand mark, mono room metadata, and plain text actions. Mobile keeps the room code centered and protects touch targets.
+### Claim button
+Outlined "+ Add me" when unclaimed, filled yellow "✓ Added" when claimed, with `aria-pressed`. Claimants appear under the item name as an avatar stack and names; unclaimed items read "Split by everyone", matching the math.
 
-### Receipt Editor
-The receipt editor is the product's signature working surface: sparse rows, visible EGP values, direct inline edits, and an explicit claim button per item. Do not hide the assignment state behind a modal.
+### Modals
+Used for the profile editor and install guide. Scrim with blur, Esc and outside-click close, body scroll locked, Tab focus trapped inside, focus returned to the opener on close. Bottom sheet below 640px.
+
+### Status
+Settlement badges: **Host** (neutral), **Not paid** (plain muted text), **Marked paid** (pending), **Confirmed** (success). Sync trouble shows as a banner under the top bar and turns the room-chip dot red.
 
 ## Do's and Don'ts
 
 ### Do:
 - **Do** keep the fair amount and the next action obvious within seconds.
-- **Do** use yellow as a functional signal for action, selection, or live state.
-- **Do** preserve readable labels, visible focus, and touch-sized controls.
-- **Do** let borders and spacing organize dense receipt information.
+- **Do** reference tokens; add a token before adding a literal color.
+- **Do** keep touch targets at 44px or larger on coarse pointers.
+- **Do** let spacing and rules organize dense receipt information.
+- **Do** respect `prefers-reduced-motion` (already handled globally).
 
 ### Don't:
-- **Don't** turn the room into a generic dashboard of equal cards.
-- **Don't** use gradients, neon glow, or decorative illustrations where the receipt itself should lead.
+- **Don't** turn the room into a dashboard of equal cards; the receipt leads.
+- **Don't** use gradients (except the photo caption scrim), neon glow, or decorative illustrations.
 - **Don't** imply payment verification; SplitShare only hands off to InstaPay and records the user's settlement mark.
-- **Don't** make mobile users reach for tiny controls or hover-only affordances.
+- **Don't** hide claim state behind a modal or hover.
+- **Don't** set text below 11px.
